@@ -7,3 +7,5 @@ kayıtların bahçeye, eve ve gece gökyüzüne dönüşür.
 
 Bu repo yalnızca yayın çıktısını (derlenmiş ve küçültülmüş dosyaları) içerir.
 Kaynak kod özeldir. Tüm hakları saklıdır; ayrıntı için `LICENSE` dosyasına bak.
+
+Üçüncü taraf bileşen: [three.js](https://threejs.org) (MIT), lisans metni `licenses/three.txt`.
